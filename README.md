@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/subodh-77/Daily-Practise/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/subodh-77/Daily-Practise/tree/master/0069-sqrtx) |
 | [0754-reach-a-number](https://github.com/subodh-77/Daily-Practise/tree/master/0754-reach-a-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/subodh-77/Daily-Practise/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2187-minimum-time-to-complete-trips](https://github.com/subodh-77/Daily-Practise/tree/master/2187-minimum-time-to-complete-trips) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/subodh-77/Daily-Practise/tree/master/0012-integer-to-roman) |
 | [0050-powx-n](https://github.com/subodh-77/Daily-Practise/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/subodh-77/Daily-Practise/tree/master/0062-unique-paths) |
+| [0069-sqrtx](https://github.com/subodh-77/Daily-Practise/tree/master/0069-sqrtx) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/subodh-77/Daily-Practise/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/subodh-77/Daily-Practise/tree/master/0486-predict-the-winner) |
 | [0507-perfect-number](https://github.com/subodh-77/Daily-Practise/tree/master/0507-perfect-number) |
@@ -617,4 +619,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/subodh-77/Daily-Practise/tree/master/0139-word-break) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/subodh-77/Daily-Practise/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
