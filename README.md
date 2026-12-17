@@ -1,6 +1,6 @@
 
 <!-- SOLVED_COUNT_START -->
-Solved Problems: 154
+Solved Problems: 155
 <!-- SOLVED_COUNT_END -->
 
 A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
