@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/subodh-77/Daily-Practise/tree/master/0226-invert-binary-tree) |
 | [0407-trapping-rain-water-ii](https://github.com/subodh-77/Daily-Practise/tree/master/0407-trapping-rain-water-ii) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/subodh-77/Daily-Practise/tree/master/0559-maximum-depth-of-n-ary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/subodh-77/Daily-Practise/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/subodh-77/Daily-Practise/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/subodh-77/Daily-Practise/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/subodh-77/Daily-Practise/tree/master/0994-rotting-oranges) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/subodh-77/Daily-Practise/tree/master/0226-invert-binary-tree) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/subodh-77/Daily-Practise/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/subodh-77/Daily-Practise/tree/master/0559-maximum-depth-of-n-ary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/subodh-77/Daily-Practise/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/subodh-77/Daily-Practise/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/subodh-77/Daily-Practise/tree/master/0785-is-graph-bipartite) |
 | [1267-count-servers-that-communicate](https://github.com/subodh-77/Daily-Practise/tree/master/1267-count-servers-that-communicate) |
@@ -300,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/subodh-77/Daily-Practise/tree/master/0507-perfect-number) |
 | [0523-continuous-subarray-sum](https://github.com/subodh-77/Daily-Practise/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/subodh-77/Daily-Practise/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/subodh-77/Daily-Practise/tree/master/0672-bulb-switcher-ii) |
 | [0754-reach-a-number](https://github.com/subodh-77/Daily-Practise/tree/master/0754-reach-a-number) |
 | [0836-rectangle-overlap](https://github.com/subodh-77/Daily-Practise/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/subodh-77/Daily-Practise/tree/master/0877-stone-game) |
@@ -418,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/subodh-77/Daily-Practise/tree/master/0187-repeated-dna-sequences) |
 | [0191-number-of-1-bits](https://github.com/subodh-77/Daily-Practise/tree/master/0191-number-of-1-bits) |
+| [0672-bulb-switcher-ii](https://github.com/subodh-77/Daily-Practise/tree/master/0672-bulb-switcher-ii) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/subodh-77/Daily-Practise/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/subodh-77/Daily-Practise/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Enumeration
