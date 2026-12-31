@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/subodh-77/Daily-Practise/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/subodh-77/Daily-Practise/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
 | [1710-maximum-units-on-a-truck](https://github.com/subodh-77/Daily-Practise/tree/master/1710-maximum-units-on-a-truck) |
+| [1774-closest-dessert-cost](https://github.com/subodh-77/Daily-Practise/tree/master/1774-closest-dessert-cost) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/subodh-77/Daily-Practise/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1833-maximum-ice-cream-bars](https://github.com/subodh-77/Daily-Practise/tree/master/1833-maximum-ice-cream-bars) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/subodh-77/Daily-Practise/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/subodh-77/Daily-Practise/tree/master/1143-longest-common-subsequence) |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/subodh-77/Daily-Practise/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/subodh-77/Daily-Practise/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [1774-closest-dessert-cost](https://github.com/subodh-77/Daily-Practise/tree/master/1774-closest-dessert-cost) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/subodh-77/Daily-Practise/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/subodh-77/Daily-Practise/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2439-minimize-maximum-of-array](https://github.com/subodh-77/Daily-Practise/tree/master/2439-minimize-maximum-of-array) |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/subodh-77/Daily-Practise/tree/master/0022-generate-parentheses) |
 | [0131-palindrome-partitioning](https://github.com/subodh-77/Daily-Practise/tree/master/0131-palindrome-partitioning) |
+| [1774-closest-dessert-cost](https://github.com/subodh-77/Daily-Practise/tree/master/1774-closest-dessert-cost) |
 ## Sorting
 |  |
 | ------- |
@@ -646,4 +649,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/subodh-77/Daily-Practise/tree/master/1143-longest-common-subsequence) |
+## Knapsack Problem
+|  |
+| ------- |
+| [1774-closest-dessert-cost](https://github.com/subodh-77/Daily-Practise/tree/master/1774-closest-dessert-cost) |
+## Mixed Knapsack
+|  |
+| ------- |
+| [1774-closest-dessert-cost](https://github.com/subodh-77/Daily-Practise/tree/master/1774-closest-dessert-cost) |
 <!---LeetCode Topics End-->
